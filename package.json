@@ -3,5 +3,5 @@
   "version": "1.0.0",
   "type": "module",
   "private": true,
-  "scripts": { "test": "node --test" }
+  "scripts": { "postinstall": "node setup.js", "test": "node --test" }
 }
